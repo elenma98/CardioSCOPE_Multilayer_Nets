@@ -1,0 +1,329 @@
+job starting
+
+============================================================================
+ FOLD 1
+============================================================================
+  Feature     97   (11 metaboliti, 86 miRNA)
+  Train      160   NSTEMI  49  SAP  80  STEMI  31
+  Test        40   NSTEMI  12  SAP  20  STEMI   8
+
+  Random Forest  -----------------------------------------------------------
+    Iperparametri   max_depth=20, min_samples_leaf=10, n_estimators=100
+
+                    CV (train)                Test
+    MCC             +0.687  [+0.64, +0.77]    +0.683  [+0.51, +0.85]
+    AUC             0.907  [0.88, 0.92]       0.924  [0.85, 0.98]
+    Bal. accuracy                             0.681
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI         11    0      1
+      SAP             0   20      0
+      STEMI           4    3      1
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-208b-3p                0.0406
+      hsa-miR-208a-3p                0.0297
+      hsa-miR-302a-5p                0.0285
+      hsa-miR-302d-3p                0.0276
+      hsa-miR-499a-5p                0.0203
+
+  Logistic Regression  -----------------------------------------------------
+    Iperparametri   C=3.16
+
+                    CV (train)                Test
+    MCC             +0.603  [+0.55, +0.69]    +0.593  [+0.39, +0.78]
+    AUC             0.887  [0.85, 0.91]       0.882  [0.79, 0.96]
+    Bal. accuracy                             0.650
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI          9    1      2
+      SAP             0   19      1
+      STEMI           5    1      2
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-208b-3p                0.8120
+      hsa-miR-642a-3p                0.4737
+      hsa-miR-26b-3p                 0.4674
+      hsa-miR-185-3p                 0.4431
+      hsa-miR-99b-5p                 0.4229
+
+============================================================================
+ FOLD 2
+============================================================================
+  Feature     92   (14 metaboliti, 78 miRNA)
+  Train      160   NSTEMI  49  SAP  80  STEMI  31
+  Test        40   NSTEMI  12  SAP  20  STEMI   8
+
+  Random Forest  -----------------------------------------------------------
+    Iperparametri   max_depth=10, min_samples_leaf=2, n_estimators=500
+
+                    CV (train)                Test
+    MCC             +0.658  [+0.64, +0.67]    +0.734  [+0.58, +0.88]
+    AUC             0.929  [0.91, 0.94]       0.945  [0.88, 0.99]
+    Bal. accuracy                             0.733
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI         12    0      0
+      SAP             1   19      0
+      STEMI           4    2      2
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-208b-3p                0.0367
+      hsa-miR-208a-3p                0.0355
+      hsa-miR-499a-5p                0.0333
+      hsa-miR-302a-5p                0.0331
+      hsa-miR-302d-3p                0.0263
+
+  Logistic Regression  -----------------------------------------------------
+    Iperparametri   C=0.1
+
+                    CV (train)                Test
+    MCC             +0.686  [+0.60, +0.76]    +0.594  [+0.41, +0.79]
+    AUC             0.906  [0.84, 0.95]       0.907  [0.82, 0.97]
+    Bal. accuracy                             0.636
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI         10    0      2
+      SAP             1   19      0
+      STEMI           4    3      1
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-208b-3p                0.2359
+      hsa-miR-499a-5p                0.1544
+      hsa-miR-362-3p                 0.1521
+      hsa-miR-378g                   0.1416
+      hsa-miR-10b-5p                 0.1377
+
+============================================================================
+ FOLD 3
+============================================================================
+  Feature     96   (15 metaboliti, 81 miRNA)
+  Train      160   NSTEMI  49  SAP  80  STEMI  31
+  Test        40   NSTEMI  12  SAP  20  STEMI   8
+
+  Random Forest  -----------------------------------------------------------
+    Iperparametri   max_depth=10, min_samples_leaf=2, n_estimators=100
+
+                    CV (train)                Test
+    MCC             +0.711  [+0.68, +0.73]    +0.727  [+0.56, +0.88]
+    AUC             0.935  [0.91, 0.95]       0.956  [0.91, 0.99]
+    Bal. accuracy                             0.722
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI         11    1      0
+      SAP             0   20      0
+      STEMI           4    2      2
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-208a-5p                0.0378
+      hsa-miR-208b-5p                0.0355
+      hsa-miR-302a-5p                0.0352
+      hsa-miR-499a-5p                0.0282
+      hsa-miR-133a-5p                0.0197
+
+  Logistic Regression  -----------------------------------------------------
+    Iperparametri   C=0.1
+
+                    CV (train)                Test
+    MCC             +0.705  [+0.62, +0.76]    +0.459  [+0.24, +0.67]
+    AUC             0.930  [0.91, 0.94]       0.793  [0.67, 0.90]
+    Bal. accuracy                             0.564
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI          8    1      3
+      SAP             1   18      1
+      STEMI           2    5      1
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-499a-5p                0.2187
+      hsa-miR-15b-5p                 0.1948
+      Valine                         0.1687
+      hsa-miR-181a-2-3p              0.1634
+      FC                             0.1532
+
+============================================================================
+ FOLD 4
+============================================================================
+  Feature     88   (18 metaboliti, 70 miRNA)
+  Train      160   NSTEMI  49  SAP  80  STEMI  31
+  Test        40   NSTEMI  12  SAP  20  STEMI   8
+
+  Random Forest  -----------------------------------------------------------
+    Iperparametri   max_depth=5, min_samples_leaf=2, n_estimators=100
+
+                    CV (train)                Test
+    MCC             +0.763  [+0.74, +0.79]    +0.763  [+0.59, +0.91]
+    AUC             0.973  [0.96, 0.98]       0.965  [0.92, 1.00]
+    Bal. accuracy                             0.764
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI         11    0      1
+      SAP             0   20      0
+      STEMI           4    1      3
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-302a-5p                0.0444
+      hsa-miR-208b-3p                0.0386
+      hsa-miR-208b-5p                0.0305
+      hsa-miR-499a-5p                0.0293
+      hsa-miR-3161                   0.0287
+
+  Logistic Regression  -----------------------------------------------------
+    Iperparametri   C=0.0316
+
+                    CV (train)                Test
+    MCC             +0.667  [+0.63, +0.73]    +0.546  [+0.36, +0.73]
+    AUC             0.918  [0.89, 0.95]       0.872  [0.77, 0.95]
+    Bal. accuracy                             0.597
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI          8    2      2
+      SAP             0   20      0
+      STEMI           5    2      1
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-208b-3p                0.1533
+      hsa-miR-499a-5p                0.1076
+      hsa-miR-4508                   0.1035
+      w3                             0.0891
+      Proline                        0.0859
+
+============================================================================
+ FOLD 5
+============================================================================
+  Feature     80   (11 metaboliti, 69 miRNA)
+  Train      160   NSTEMI  48  SAP  80  STEMI  32
+  Test        40   NSTEMI  13  SAP  20  STEMI   7
+
+  Random Forest  -----------------------------------------------------------
+    Iperparametri   max_depth=20, min_samples_leaf=5, n_estimators=100
+
+                    CV (train)                Test
+    MCC             +0.678  [+0.57, +0.73]    +0.713  [+0.53, +0.88]
+    AUC             0.935  [0.90, 0.97]       0.960  [0.92, 0.99]
+    Bal. accuracy                             0.733
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI         10    1      2
+      SAP             0   20      0
+      STEMI           1    3      3
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-302a-5p                0.0411
+      hsa-miR-208a-5p                0.0397
+      hsa-miR-208a-3p                0.0339
+      hsa-miR-208b-5p                0.0279
+      hsa-miR-490-5p                 0.0205
+
+  Logistic Regression  -----------------------------------------------------
+    Iperparametri   C=0.316
+
+                    CV (train)                Test
+    MCC             +0.653  [+0.57, +0.70]    +0.670  [+0.47, +0.85]
+    AUC             0.891  [0.86, 0.91]       0.905  [0.82, 0.97]
+    Bal. accuracy                             0.725
+
+    Tabella di contingenza (righe = vere, colonne = predette)
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI         11    1      1
+      SAP             1   18      1
+      STEMI           2    2      3
+
+    Top 5 SHAP (mean |SHAP|)
+      hsa-miR-208a-3p                0.3109
+      hsa-miR-378g                   0.2795
+      hsa-miR-450a-5p                0.2243
+      hsa-miR-378c                   0.2182
+      hsa-miR-320d                   0.2175
+
+
+============================================================================
+ RIEPILOGO - metriche sul test fold
+============================================================================
+
+  MCC                    Random Forest         Logistic Regression
+  ----------------------------------------------------------------
+  fold 1        +0.683  [+0.51, +0.85]      +0.593  [+0.39, +0.78]
+  fold 2        +0.734  [+0.58, +0.88]      +0.594  [+0.41, +0.79]
+  fold 3        +0.727  [+0.56, +0.88]      +0.459  [+0.24, +0.67]
+  fold 4        +0.763  [+0.59, +0.91]      +0.546  [+0.36, +0.73]
+  fold 5        +0.713  [+0.53, +0.88]      +0.670  [+0.47, +0.85]
+  ----------------------------------------------------------------
+  media                0.724 +/- 0.029             0.572 +/- 0.077
+
+  AUC                    Random Forest         Logistic Regression
+  ----------------------------------------------------------------
+  fold 1           0.924  [0.85, 0.98]         0.882  [0.79, 0.96]
+  fold 2           0.945  [0.88, 0.99]         0.907  [0.82, 0.97]
+  fold 3           0.956  [0.91, 0.99]         0.793  [0.67, 0.90]
+  fold 4           0.965  [0.92, 1.00]         0.872  [0.77, 0.95]
+  fold 5           0.960  [0.92, 0.99]         0.905  [0.82, 0.97]
+  ----------------------------------------------------------------
+  media                0.950 +/- 0.016             0.872 +/- 0.047
+
+
+  Tabelle di contingenza - somma sui fold (righe = vere, colonne = predette)
+
+    Random Forest
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI         55    2      4
+      SAP             1   99      0
+      STEMI          17   11     11
+
+    Logistic Regression
+      predicted  NSTEMI  SAP  STEMI
+      true                         
+      NSTEMI         46    5     10
+      SAP             3   94      3
+      STEMI          18   13      8
+
+  Top 10 SHAP - Random Forest (mean |SHAP| medio sui fold)
+                     n_folds  NSTEMI     SAP   STEMI  mean_abs_shap
+    feature                                                        
+    hsa-miR-208b-3p        3  0.0373  0.0579  0.0207         0.0386
+    hsa-miR-302a-5p        5  0.0392  0.0523  0.0179         0.0365
+    hsa-miR-208a-3p        3  0.0294  0.0490  0.0207         0.0330
+    hsa-miR-208b-5p        3  0.0388  0.0412  0.0139         0.0313
+    hsa-miR-3161           1  0.0162  0.0274  0.0425         0.0287
+    hsa-miR-499a-5p        4  0.0271  0.0415  0.0148         0.0278
+    hsa-miR-208a-5p        5  0.0225  0.0411  0.0186         0.0274
+    hsa-miR-302d-3p        2  0.0325  0.0369  0.0115         0.0270
+    hsa-miR-133a-5p        5  0.0212  0.0233  0.0076         0.0174
+    hsa-miR-490-5p         2  0.0153  0.0248  0.0096         0.0166
+
+  Top 10 SHAP - Logistic Regression (mean |SHAP| medio sui fold)
+                     n_folds  NSTEMI     SAP   STEMI  mean_abs_shap
+    feature                                                        
+    hsa-miR-642a-3p        1  0.6233  0.7105  0.0873         0.4737
+    hsa-miR-208b-3p        3  0.3883  0.6006  0.2123         0.4004
+    hsa-miR-484            1  0.0655  0.5313  0.5969         0.3979
+    hsa-miR-202-3p         1  0.2748  0.5273  0.2524         0.3515
+    hsa-miR-4690-3p        1  0.4994  0.3102  0.1892         0.3329
+    hsa-miR-3195           1  0.2137  0.4849  0.2712         0.3232
+    hsa-miR-1246           1  0.4715  0.3043  0.1673         0.3144
+    VLDL-C                 1  0.0388  0.3931  0.4320         0.2880
+    hsa-miR-16-2-3p        1  0.2576  0.1562  0.4138         0.2759
+    hsa-miR-208a-3p        3  0.3766  0.2722  0.1551         0.2680
+
+  Risultati salvati in /my_data/main/Codes/CardioSCOPE_Multilayer_Pipeline/Results/Separability
+job finished

@@ -1,0 +1,35 @@
+job starting
+       model    cls         feature  n_folds  n_samples  mean_abs_shap  mean_shap
+      LogReg    SAP hsa-miR-208b-3p        3        120         0.6006    -0.0233
+      LogReg    SAP hsa-miR-499a-5p        4        160         0.3194    -0.0088
+      LogReg    SAP hsa-miR-208a-3p        3        120         0.2722     0.0121
+      LogReg    SAP hsa-miR-302a-5p        5        200         0.0717    -0.0043
+      LogReg    SAP hsa-miR-302d-3p        2         80         0.0418    -0.0066
+      LogReg  STEMI hsa-miR-208b-3p        3        120         0.2123     0.0083
+      LogReg  STEMI hsa-miR-208a-3p        3        120         0.1551    -0.0173
+      LogReg  STEMI hsa-miR-302a-5p        5        200         0.1305     0.0133
+      LogReg  STEMI hsa-miR-499a-5p        4        160         0.1003     0.0025
+      LogReg  STEMI hsa-miR-302d-3p        2         80         0.0303    -0.0048
+      LogReg NSTEMI hsa-miR-208b-3p        3        120         0.3883     0.0149
+      LogReg NSTEMI hsa-miR-208a-3p        3        120         0.3766     0.0053
+      LogReg NSTEMI hsa-miR-499a-5p        4        160         0.2191     0.0063
+      LogReg NSTEMI hsa-miR-302d-3p        2         80         0.0721     0.0114
+      LogReg NSTEMI hsa-miR-302a-5p        5        200         0.0588    -0.0090
+RandomForest    SAP hsa-miR-208b-3p        3        120         0.0579     0.0129
+RandomForest    SAP hsa-miR-302a-5p        5        200         0.0523     0.0160
+RandomForest    SAP hsa-miR-208a-3p        3        120         0.0490     0.0113
+RandomForest    SAP hsa-miR-499a-5p        4        160         0.0415     0.0099
+RandomForest    SAP hsa-miR-302d-3p        2         80         0.0369     0.0098
+RandomForest  STEMI hsa-miR-208a-3p        3        120         0.0207    -0.0059
+RandomForest  STEMI hsa-miR-208b-3p        3        120         0.0207    -0.0062
+RandomForest  STEMI hsa-miR-302a-5p        5        200         0.0179    -0.0071
+RandomForest  STEMI hsa-miR-499a-5p        4        160         0.0148    -0.0054
+RandomForest  STEMI hsa-miR-302d-3p        2         80         0.0115    -0.0063
+RandomForest NSTEMI hsa-miR-302a-5p        5        200         0.0392    -0.0089
+RandomForest NSTEMI hsa-miR-208b-3p        3        120         0.0373    -0.0067
+RandomForest NSTEMI hsa-miR-302d-3p        2         80         0.0325    -0.0035
+RandomForest NSTEMI hsa-miR-208a-3p        3        120         0.0294    -0.0054
+RandomForest NSTEMI hsa-miR-499a-5p        4        160         0.0271    -0.0045
+[OK] Salvato: /my_data/main/Codes/CardioSCOPE_Multilayer_Pipeline/Results/Plots/SHAP/shap_summary.png
+[OK] Salvato: /my_data/main/Codes/CardioSCOPE_Multilayer_Pipeline/Results/Plots/SHAP/shap_summary.pdf
+job finished
